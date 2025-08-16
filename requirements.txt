@@ -1,0 +1,18 @@
+requests>=2.31
+python-dotenv>=1.0
+langchain>=0.2
+openai>=1.40
+tiktoken>=0.7
+chromadb>=0.5
+sentence-transformers>=3.0
+fastapi>=0.111
+uvicorn[standard]>=0.30
+streamlit>=1.36
+pytest>=8.2
+beautifulsoup4
+pandas
+transformers>=4.42.0
+accelerate>=0.31.0
+torch           # or install CUDA build: pip install torch --index-url https://download.pytorch.org/whl/cu121
+safetensors
+numpy
