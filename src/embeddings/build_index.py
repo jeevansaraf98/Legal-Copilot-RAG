@@ -7,7 +7,7 @@ PROC_DIR = "data/processed"
 DB_DIR = "data/vectorstore"
 os.makedirs(DB_DIR, exist_ok=True)
 
-MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"  # good default; swap for legal model later
+MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2" 
 embed_fn = embedding_functions.SentenceTransformerEmbeddingFunction(model_name=MODEL_NAME)
 
 def main():
