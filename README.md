@@ -3,8 +3,6 @@
 A **domain-specific Legal Copilot** built on publicly available court opinions from [CourtListener (Free Law Project)](https://www.courtlistener.com/).  
 This project demonstrates a **Retrieval-Augmented Generation (RAG)** pipeline for case law research and Q&A.
 
-> **Disclaimer**: This tool is **not legal advice**. It is for **research, educational, and demo purposes only**.
-
 
 ## 🚀 Features
 
